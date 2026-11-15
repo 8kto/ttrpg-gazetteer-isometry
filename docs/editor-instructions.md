@@ -25,7 +25,7 @@
   [Правила для ведущего](../src/markdown/referee/3001-homerules.md),
   [Черновик простоя для ведущего](../src/markdown/referee/1021-khinis-downtime-referee.md).
 - Материалы ведущего: [Места](../src/markdown/referee/1001-khinis-poi.md),
-  [Персонажи](../src/markdown/referee/1011-khinis-npcs.md), [Слухи](../src/markdown/referee/0500-rumors.md).
+  [Персонажи](../src/markdown/referee/1011-khinis-npcs.md), [Слухи](../src/markdown/referee/0501-rumors.md).
 - Намеренные отступления от истории: [Анахронизмы](../src/markdown/player/9001-anachronism.md).
 
 Приоритет: явное задание пользователя → правила этих инструкций для оформления и стиля → установленные факты и домашние
