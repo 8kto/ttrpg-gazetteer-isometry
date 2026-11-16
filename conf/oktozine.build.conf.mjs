@@ -86,7 +86,7 @@ const config = {
   keepWebServer: true,
   invalidateBuildOnPattern: /\$refs-/,
   skipped: ['$refs-blocks.md', '$refs-stats.md', '$refs-items.md', '$notes.md', 'server.html'],
-  referenceFiles: ['src/markdown/$refs-stats.md', 'src/markdown/$refs-items.md', 'src/markdown/$refs-blocks.md'],
+  referenceFiles: ['src/markdown/$refs-stats.md', 'src/markdown/$refs-items.md'],
   draftWatermarkHtml: '<strong>Черновая версия, не для распространения</strong>',
   chapterRefPattern: 'A-FPQS',
   tocConfig: {
