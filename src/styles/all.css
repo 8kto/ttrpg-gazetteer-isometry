@@ -41,11 +41,11 @@ h2 {
 
 h3 {
   @apply text-lg;
-  @apply mb-1 mt-3;
+  @apply mb-1 mt-4;
   @apply font-semibold;
   border-color: var(--color-primary);
   line-height: 1.25rem;
-  color: var(--color-secondary);
+  color: var(--color-accent);
 }
 
 h3:has(+ .list-to-table--converted) {
@@ -352,6 +352,19 @@ ul li::before {
   /* Лёгкая «грязь» вокруг: микро-тени без размытого мыла */
   /*filter: drop-shadow(0 0 0.2px #000) drop-shadow(0 0 0.6px rgba(0, 0, 0, 0.35));*/
   transform: rotate(-180deg);
+}
+
+code,
+kbd,
+samp,
+pre {
+  font-family: var(--font-regular-condensed);
+  color: var(--color-primary);
+}
+
+.content code {
+  break-inside: avoid;
+  text-wrap: nowrap;
 }
 
 .doc-toc a {
