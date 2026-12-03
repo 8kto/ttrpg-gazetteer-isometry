@@ -9,24 +9,24 @@
 Перед работой прочитай целевой раздел и связанные с ним документы из списка ниже. Факты, термины и значения хранятся в
 этих документах: не составляй их копии в инструкциях или отдельный дублирующий глоссарий.
 
-- Мир и его история: [Мир](../src/markdown/player/0100-world.md), [Империи](../src/markdown/player/0103-empires.md),
+- Мир и его история: [Мир](../src/markdown/setting/0100-world.md), [Империи](../src/markdown/setting/0103-empires.md),
   [Хронология](../src/markdown/$timeline.md).
-- Языки, религия и имена: [Языки](../src/markdown/player/0105-langs.md), [Культы](../src/markdown/player/0110-cults.md),
-  [Имена](../src/markdown/player/2010-names.md).
-- Быт и атмосфера: [Жизнь и досуг](../src/markdown/player/0200-life-leisure.md),
-  [Еда](../src/markdown/player/0220-food.md), [Хинис](../src/markdown/player/0300-city.md).
-- Время, единицы и цены: [Календарь](../src/markdown/player/0150-time.md),
-  [Меры и счёт](../src/markdown/player/0205-measures.md), [Деньги](../src/markdown/player/0210-money.md),
-  [Товары в Хинисе](../src/markdown/player/0310-equip.md).
-- Игровые правила: [Варианты персонажей](../src/markdown/player/2000-player-options.md),
-  [Создание персонажа](../src/markdown/player/3001-homerules-generation.md),
-  [Бой](../src/markdown/player/3002-homerules-combat.md),
-  [Простой для игроков](../src/markdown/player/3021-khinis-downtime-players.md),
+- Языки, религия и имена: [Языки](../src/markdown/setting/0105-langs.md), [Культы](../src/markdown/setting/0110-cults.md),
+  [Имена](../src/markdown/setting/2010-names.md).
+- Быт и атмосфера: [Жизнь и досуг](../src/markdown/setting/0200-life-leisure.md),
+  [Еда](../src/markdown/setting/0220-food.md), [Хинис](../src/markdown/setting/0300-city.md).
+- Время, единицы и цены: [Календарь](../src/markdown/setting/0150-time.md),
+  [Меры и счёт](../src/markdown/setting/0205-measures.md), [Деньги](../src/markdown/setting/0210-money.md),
+  [Товары в Хинисе](../src/markdown/setting/0310-equip.md).
+- Игровые правила: [Варианты персонажей](../src/markdown/setting/2000-player-options.md),
+  [Создание персонажа](../src/markdown/setting/3001-homerules-generation.md),
+  [Бой](../src/markdown/setting/3002-homerules-combat.md),
+  [Простой для игроков](../src/markdown/setting/3021-khinis-downtime-players.md),
   [Правила для ведущего](../src/markdown/referee/3001-homerules.md),
   [Черновик простоя для ведущего](../src/markdown/referee/1021-khinis-downtime-referee.md).
 - Материалы ведущего: [Места](../src/markdown/referee/1001-khinis-poi.md),
   [Персонажи](../src/markdown/referee/1011-khinis-npcs.md), [Слухи](../src/markdown/referee/0501-rumors.md).
-- Намеренные отступления от истории: [Анахронизмы](../src/markdown/player/9001-anachronism.md).
+- Намеренные отступления от истории: [Анахронизмы](../src/markdown/setting/9001-anachronism.md).
 
 Приоритет: явное задание пользователя → правила этих инструкций для оформления и стиля → установленные факты и домашние
 правила проекта → ранее согласованные формулировки → общие языковые и жанровые предпочтения.
@@ -65,7 +65,7 @@
 ## 4. Стиль
 
 Пиши ясным, естественным русским языком. Сохраняй авторский голос, лаконичность, уместный юмор, странность и игровой
-темп. Атмосферные описания соотноси с [описанием Хиниса](../src/markdown/player/0300-city.md), а правила делай удобными
+темп. Атмосферные описания соотноси с [описанием Хиниса](../src/markdown/setting/0300-city.md), а правила делай удобными
 для быстрого чтения за столом.
 
 - Предпочитай конкретные действия и детали отвлечённым оценкам. Не делай текст литературнее только ради красоты.

@@ -19,7 +19,7 @@ const tocOverrides = {
 /** @type {Partial<IDocumentConfig>} */
 const playerBookConf = {
   id: 'main',
-  markdownPath: 'src/markdown/player',
+  markdownPath: 'src/markdown/setting',
   documentTitle: 'Зловещая Изометрия: газетир',
   documentFileName: 'Зловещая Изометрия: газетир ({{version}}).pdf',
   header: 'Зловещая Изометрия: газетир',
