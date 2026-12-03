@@ -19,6 +19,10 @@
   background-image: url('http://localhost:3001/images/covers/sebek-cover.png');
   background-size: cover;
 }
+#cover-image--player {
+  background-image: url('http://localhost:3001/images/covers/Kargochtonothep.png');
+  background-size: cover;
+}
 
 /******************* FRONT COVER **********************/
 .cover-image {

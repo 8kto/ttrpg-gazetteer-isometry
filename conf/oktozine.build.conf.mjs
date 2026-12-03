@@ -1,7 +1,7 @@
 /** @import { IDocumentConfig, IModuleBuilderConfig, ITocOverrides } from 'oktozine/types' */
 
 /** @type {ITocOverrides} */
-const mainTocConf = {
+const settingTocConf = {
   dropLabels: ['Зловещая Изометрия: газетир', 'Содержание'],
   dropItemsFromLabels: ['Благодарности и техническая информация'],
   alwaysInclude: ['Имена народов сеттинга'],
@@ -11,13 +11,13 @@ const mainTocConf = {
 const tocOverrides = {
   dropLabels: ['Содержание'],
   documents: {
-    main: mainTocConf,
-    osr: mainTocConf,
+    main: settingTocConf,
+    osr: settingTocConf,
   },
 }
 
 /** @type {Partial<IDocumentConfig>} */
-const playerBookConf = {
+const settingBookConf = {
   id: 'main',
   markdownPath: 'src/markdown/setting',
   documentTitle: 'Зловещая Изометрия: газетир',
@@ -27,6 +27,35 @@ const playerBookConf = {
   backCoverHtmlFile: '9999-back-cover.md',
   include: [],
   skipped: ['0501-rumors.md', '0200-desert.md', '1500-names.md'],
+  tocConfig: {
+    headersSelector: 'h1:not([data-skip-toc]), h2:not([data-skip-toc]), h3, h4, h5',
+    rootClassName: 'toc--main',
+    renderMaxLevel: 2,
+  },
+  tocOverrides: tocOverrides,
+  bookmarksConfig: {
+    config: 'build/$toc-main.json',
+    skipFirstPages: 3,
+    skipLastPages: 1,
+  },
+  buildPartSize: 8,
+  buildProcessesNum: 1,
+  skipHeaderAndFooter: [-1, 1, 2, 3],
+  skipFooter: [],
+  macros: [],
+}
+
+/** @type {Partial<IDocumentConfig>} */
+const playerBookConf = {
+  id: 'player',
+  markdownPath: 'src/markdown/player',
+  documentTitle: 'Шипы и Порталы',
+  documentFileName: 'Шипы и Порталы ({{version}}).pdf',
+  header: 'Шипы и Порталы',
+  coverHtmlFile: '0010-cover.md',
+  backCoverHtmlFile: '9999-back-cover.md',
+  include: [],
+  skipped: [],
   tocConfig: {
     headersSelector: 'h1:not([data-skip-toc]), h2:not([data-skip-toc]), h3, h4, h5',
     rootClassName: 'toc--main',
@@ -93,7 +122,7 @@ const config = {
     rootId: 'toc-main',
   },
   skipHeaderAndFooter: [1, -1],
-  documents: [playerBookConf, refereeBookConf],
+  documents: [settingBookConf, refereeBookConf, playerBookConf],
 }
 
 export default config
