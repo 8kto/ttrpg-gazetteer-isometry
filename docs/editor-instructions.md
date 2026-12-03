@@ -11,17 +11,16 @@
 
 - Мир и его история: [Мир](../src/markdown/setting/0100-world.md), [Империи](../src/markdown/setting/0103-empires.md),
   [Хронология](../src/markdown/$timeline.md).
-- Языки, религия и имена: [Языки](../src/markdown/setting/0105-langs.md), [Культы](../src/markdown/setting/0110-cults.md),
-  [Имена](../src/markdown/setting/2010-names.md).
+- Языки, религия и имена: [Языки](../src/markdown/setting/0105-langs.md),
+  [Культы](../src/markdown/setting/0110-cults.md), [Имена](../src/markdown/player/2010-names.md).
 - Быт и атмосфера: [Жизнь и досуг](../src/markdown/setting/0200-life-leisure.md),
   [Еда](../src/markdown/setting/0220-food.md), [Хинис](../src/markdown/setting/0300-city.md).
 - Время, единицы и цены: [Календарь](../src/markdown/setting/0150-time.md),
   [Меры и счёт](../src/markdown/setting/0205-measures.md), [Деньги](../src/markdown/setting/0210-money.md),
-  [Товары в Хинисе](../src/markdown/setting/0310-equip.md).
-- Игровые правила: [Варианты персонажей](../src/markdown/setting/2000-player-options.md),
-  [Создание персонажа](../src/markdown/setting/3001-homerules-generation.md),
-  [Бой](../src/markdown/setting/3002-homerules-combat.md),
-  [Простой для игроков](../src/markdown/setting/3021-khinis-downtime-players.md),
+  [Товары в Хинисе](../src/markdown/player/3010-equip.md).
+- Игровые правила: [Варианты персонажей](../src/markdown/player/2000-player-options.md),
+  [Создание персонажа](../src/markdown/player/1001-generation.md), [Бой](../src/markdown/player/1011-combat.md),
+  [Простой для игроков](../src/markdown/player/3021-khinis-downtime-players.md),
   [Правила для ведущего](../src/markdown/referee/3001-homerules.md),
   [Черновик простоя для ведущего](../src/markdown/referee/1021-khinis-downtime-referee.md).
 - Материалы ведущего: [Места](../src/markdown/referee/1001-khinis-poi.md),
