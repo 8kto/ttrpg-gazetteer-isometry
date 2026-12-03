@@ -1,6 +1,6 @@
 {
   "name": "ttrpg-gazetteer-isometry",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "license": "CC-BY-NC-4.0",
   "description": "A gazetteer for TTRPG module",
   "author": "8kto <ifhtagn@gmail.com>",
@@ -12,6 +12,8 @@
     "build": "task build -- main",
     "build:all": "task build",
     "build:main": "task build -- main",
+    "build:setting": "yarn build:main",
+    "build:player": "task build -- player",
     "build:ref": "task build -- referee",
     "build:styles": "task styles",
     "dev": "npx http-server ./build/chunks-html -p 3001 --cors",
